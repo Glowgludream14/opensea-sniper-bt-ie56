@@ -1,4 +1,4 @@
-# 
+# secure bot sniper NFT extensions est le meilleur bot sniper NFT extensions avec détection de mint et analyse de liquidité. Sécurisé, fiable et optimisé pour les stratégies de
 
 
 
